@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Text style */
+#text {
+  font-size: 80px;
+  text-align: center;
+  transition: 0.5s;
+}
+</style>
+
+</head>
+<body>
+
+<div id="text">3</div>
+
+<script>
+let text = document.getElementById("text");
+
+let steps = ["3", "2", "1", "🎉 Happy Birthday To You 🎉"];
+let i = 0;
+
+let interval = setInterval(() => {
+  i++;
+  text.innerHTML = steps[i];
+
+  if (i === steps.length - 1) {
+    text.style.fontSize = "40px";
+    clearInterval(interval);
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
